@@ -41,22 +41,22 @@
       "url": "https://data.giss.nasa.gov/gistemp/maps/"
     },
     "nasa_power/grid20_global_sample_monthly.csv": {
-      "bytes": 14331,
-      "last_observation": "202609",
+      "bytes": 14360,
+      "last_observation": "202610",
       "note": "",
       "retrieval_method": "POWER API x126 points",
-      "retrieved_utc": "2026-11-12T15:11:22+00:00",
-      "sha256": "f7bb3494668c0ea79ae8a0129b1c26470f1ba4b1dd5c959bf71d7e9f2f7560f4",
+      "retrieved_utc": "2026-12-12T22:15:45+00:00",
+      "sha256": "054e57f5cc577a266d43e95adfe49b7525b814fd72deec64ff8cacb987c7ca92",
       "source_published": null,
       "url": "https://power.larc.nasa.gov/api/temporal/monthly/point"
     },
     "nasa_power/grid20_point_stats.csv": {
-      "bytes": 14701,
-      "last_observation": "202609",
+      "bytes": 14712,
+      "last_observation": "202610",
       "note": "",
       "retrieval_method": "POWER API x126 points",
-      "retrieved_utc": "2026-11-12T15:11:22+00:00",
-      "sha256": "7f876ce42c9d449d40c5f4c470e5432a079a8e9757a97aefe17a684f288fa848",
+      "retrieved_utc": "2026-12-12T22:15:45+00:00",
+      "sha256": "be3be3c33fda578a40f8a930d9e140305a6a38b81f7bba68d920a4a46f364dfc",
       "source_published": null,
       "url": "https://power.larc.nasa.gov/api/temporal/monthly/point"
     },
@@ -71,32 +71,32 @@
       "url": "https://sealevel.nasa.gov/vital-signs/global-mean-sea-level/"
     },
     "ncei/global_ocean_tavg_1950_2026.csv": {
-      "bytes": 11061,
-      "last_observation": "2026-09",
+      "bytes": 11081,
+      "last_observation": "2026-11",
       "note": "",
       "retrieval_method": "direct HTTPS",
-      "retrieved_utc": "2026-11-12T15:09:49+00:00",
-      "sha256": "f8f14ca815dbeaac52068635feae7180109cdc63a67de2387df1835846354b3f",
+      "retrieved_utc": "2026-12-12T22:14:47+00:00",
+      "sha256": "21ad4c9a600e2617c2331da065402667f5fe28985c347410d3699b6ea37a669b",
       "source_published": null,
       "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series/globe/ocean/tavg/1/0/1950-2026/data.csv"
     },
     "noaa_gml/co2_mm_mlo.csv": {
-      "bytes": 20618,
-      "last_observation": "2026-09",
+      "bytes": 20643,
+      "last_observation": "2026-10",
       "note": "",
       "retrieval_method": "direct HTTPS",
-      "retrieved_utc": "2026-11-12T15:09:48+00:00",
-      "sha256": "25c161f9212d3bb0328e67542f98d182718bfa8811da6f1216f10fd8377a7c71",
-      "source_published": "Fri Oct  9 13:08:07 2026",
+      "retrieved_utc": "2026-12-12T22:14:47+00:00",
+      "sha256": "62e1b885624c345701bd019ed00ec70b4bc5a0ba8859572a0a62e27e9437da94",
+      "source_published": "Thu Nov 19 14:14:34 2026",
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv"
     },
     "nsidc/N_monthly_extent_area_v4.0.csv": {
-      "bytes": 11031,
-      "last_observation": "2026-10",
+      "bytes": 11049,
+      "last_observation": "2026-11",
       "note": "",
       "retrieval_method": "direct HTTPS (12 monthly files merged)",
-      "retrieved_utc": "2026-11-12T15:09:50+00:00",
-      "sha256": "fbf6c24520eb778a98fa284ed8cf909301f449eb1314a8d44d8b662f8220a7fa",
+      "retrieved_utc": "2026-12-12T22:14:50+00:00",
+      "sha256": "a2718bac033b0a576d449498eb6d4d8a840ad5dcb3585a0b770357487a5d8ef6",
       "source_published": null,
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/"
     }
