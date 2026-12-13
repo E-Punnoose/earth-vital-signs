@@ -1,4 +1,4 @@
-# Results — models run 2026-12-12T22:22:22+00:00
+# Results — models run 2026-12-13T21:46:33+00:00
 
 Generated automatically from `data/processed/dashboard.json`. Reference month October 2026; forecast window November 2026 – October 2028.
 
@@ -43,7 +43,7 @@ Rolling-origin evaluation: 20 origins, 6 months apart, each forecasting to Octob
 | Aerosol optical depth | Linear regression (trend + month effects) | 0.00983 | 0.007823 | 4.61% | 0.844 | +18% | Seasonal naive | 83% / 97% | one-step errors remain autocorrelated (Ljung-Box p <= 0.05): the model misses some persistent structure, so intervals may be optimistic; systematic bias of +0.00398 per month (t-test p <= 0.05); errors consistent with normality. |
 | Global temperature | ARIMA / SARIMA ARIMA(2, 1, 1)x(0, 1, 1)[12] | 0.1717 | 0.1315 | n/a | 0.720 | +23% | Random walk with drift | 88% / 97% | no significant autocorrelation left in one-step errors (Ljung-Box p > 0.05); systematic bias of -0.029 per month (t-test p <= 0.05); errors consistent with normality. |
 | Sea surface temperature | ARIMA / SARIMA ARIMA(1, 0, 1) trend=ct | 0.1119 | 0.08421 | n/a | 0.854 | +14% | Persistence (naive) | 83% / 94% | no significant autocorrelation left in one-step errors (Ljung-Box p > 0.05); no significant bias; errors consistent with normality. |
-| Land temperature | ARIMA / SARIMA ARIMA(1, 0, 1) trend=ct | 0.2144 | 0.1673 | n/a | 0.712 | +20% | Seasonal naive | 90% / 98% | no significant autocorrelation left in one-step errors (Ljung-Box p > 0.05); systematic bias of -0.0653 per month (t-test p <= 0.05); errors consistent with normality. |
+| Land temperature | ARIMA / SARIMA ARIMA(1, 0, 1) trend=ct | 0.2143 | 0.1673 | n/a | 0.712 | +20% | Seasonal naive | 90% / 98% | no significant autocorrelation left in one-step errors (Ljung-Box p > 0.05); systematic bias of -0.0657 per month (t-test p <= 0.05); errors consistent with normality. |
 | Arctic sea ice | ARIMA / SARIMA ARIMA(1, 1, 2)x(0, 1, 1)[12] | 0.3881 | 0.317 | 3.70% | 0.877 | +16% | Seasonal naive | 84% / 98% | no significant autocorrelation left in one-step errors (Ljung-Box p > 0.05); no significant bias; errors consistent with normality. |
 | Precipitation | ARIMA / SARIMA ARIMA(1, 0, 1) trend=ct | 0.1467 | 0.1169 | 4.53% | 0.773 | +23% | Persistence (naive) | 89% / 99% | no significant autocorrelation left in one-step errors (Ljung-Box p > 0.05); no significant bias; errors consistent with normality. |
 
@@ -53,10 +53,10 @@ Rolling-origin evaluation: 20 origins, 6 months apart, each forecasting to Octob
 |---|---|---|---|---|---|---|---|---|
 | CO₂ | 5.039 | 4.17 | 1.218 | 3.477 | **0.5761** | 1.071 | 0.8769 | 1.097 |
 | Sea level | 8.876 | 6.047 | 3.081 | 5.686 | 3.187 | 3.229 | **2.643** | 2.723 |
-| Aerosol optical depth | 0.02669 | 0.01195 | 0.01216 | **0.00983** | 0.01002 | 0.01082 | 0.01007 | 0.0132 |
+| Aerosol optical depth | 0.02669 | 0.01195 | 0.01216 | **0.00983** | 0.01002 | 0.01082 | 0.009903 | 0.0132 |
 | Global temperature | 0.2409 | 0.2301 | 0.2242 | 0.182 | 0.1824 | 0.2098 | **0.1717** | 0.2163 |
 | Sea surface temperature | 0.1301 | 0.1524 | 0.1307 | 0.1391 | 0.1198 | 0.1298 | **0.1119** | 0.1195 |
-| Land temperature | 0.2885 | 0.2678 | 0.2935 | 0.2162 | 0.2197 | 0.2518 | **0.2144** | 0.2671 |
+| Land temperature | 0.2885 | 0.2678 | 0.2935 | 0.2162 | 0.2197 | 0.2518 | **0.2143** | 0.2671 |
 | Arctic sea ice | 3.689 | 0.4602 | 0.4605 | 0.4872 | 0.4577 | 0.4994 | **0.3881** | 0.4597 |
 | Precipitation | 0.1899 | 0.1985 | 0.1929 | 0.1472 | 0.1569 | 0.1544 | **0.1467** | 0.1632 |
 

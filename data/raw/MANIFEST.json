@@ -45,7 +45,7 @@
       "last_observation": "202610",
       "note": "",
       "retrieval_method": "POWER API x126 points",
-      "retrieved_utc": "2026-12-12T22:15:45+00:00",
+      "retrieved_utc": "2026-12-13T21:37:49+00:00",
       "sha256": "054e57f5cc577a266d43e95adfe49b7525b814fd72deec64ff8cacb987c7ca92",
       "source_published": null,
       "url": "https://power.larc.nasa.gov/api/temporal/monthly/point"
@@ -55,7 +55,7 @@
       "last_observation": "202610",
       "note": "",
       "retrieval_method": "POWER API x126 points",
-      "retrieved_utc": "2026-12-12T22:15:45+00:00",
+      "retrieved_utc": "2026-12-13T21:37:49+00:00",
       "sha256": "be3be3c33fda578a40f8a930d9e140305a6a38b81f7bba68d920a4a46f364dfc",
       "source_published": null,
       "url": "https://power.larc.nasa.gov/api/temporal/monthly/point"
@@ -75,7 +75,7 @@
       "last_observation": "2026-11",
       "note": "",
       "retrieval_method": "direct HTTPS",
-      "retrieved_utc": "2026-12-12T22:14:47+00:00",
+      "retrieved_utc": "2026-12-13T21:36:34+00:00",
       "sha256": "21ad4c9a600e2617c2331da065402667f5fe28985c347410d3699b6ea37a669b",
       "source_published": null,
       "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series/globe/ocean/tavg/1/0/1950-2026/data.csv"
@@ -85,7 +85,7 @@
       "last_observation": "2026-10",
       "note": "",
       "retrieval_method": "direct HTTPS",
-      "retrieved_utc": "2026-12-12T22:14:47+00:00",
+      "retrieved_utc": "2026-12-13T21:36:33+00:00",
       "sha256": "62e1b885624c345701bd019ed00ec70b4bc5a0ba8859572a0a62e27e9437da94",
       "source_published": "Thu Nov 19 14:14:34 2026",
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv"
@@ -95,7 +95,7 @@
       "last_observation": "2026-11",
       "note": "",
       "retrieval_method": "direct HTTPS (12 monthly files merged)",
-      "retrieved_utc": "2026-12-12T22:14:50+00:00",
+      "retrieved_utc": "2026-12-13T21:36:35+00:00",
       "sha256": "a2718bac033b0a576d449498eb6d4d8a840ad5dcb3585a0b770357487a5d8ef6",
       "source_published": null,
       "url": "https://noaadata.apps.nsidc.org/NOAA/G02135/north/monthly/data/"
